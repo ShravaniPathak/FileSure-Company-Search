@@ -339,7 +339,6 @@ if search_submitted:
                             st.markdown(
                                 f'<div class="company-number">'
                                 f'Registration number: {company["company_number"]}'
-                                f'{company["company_number"]}'
                                 f'</div>',
                                 unsafe_allow_html=True
                             )
